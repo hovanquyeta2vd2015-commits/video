@@ -3623,5 +3623,12 @@
    "gậy"
   ],
   "may_ve": 1
+ },
+ "ve_canh_phong_hop": {
+  "ten": "Phòng họp",
+  "tu_khoa": [
+   "phòng họp"
+  ],
+  "may_ve": 1
  }
 }
