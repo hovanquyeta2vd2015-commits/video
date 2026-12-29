@@ -3711,5 +3711,13 @@
    "gậy"
   ],
   "may_ve": 1
+ },
+ "ve_quyen_sach_cay_but": {
+  "ten": "quyển sách và cây bút",
+  "tu_khoa": [
+   "quyển sách",
+   "bút"
+  ],
+  "may_ve": 1
  }
 }
