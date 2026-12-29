@@ -3680,5 +3680,13 @@
    "giấy"
   ],
   "may_ve": 1
+ },
+ "ve_chiec_cup_bang_khen": {
+  "ten": "chiếc cúp và bằng khen",
+  "tu_khoa": [
+   "cúp",
+   "bằng khen"
+  ],
+  "may_ve": 1
  }
 }
