@@ -3658,5 +3658,12 @@
    "phòng ngủ"
   ],
   "may_ve": 1
+ },
+ "ve_buc_anh": {
+  "ten": "bức ảnh",
+  "tu_khoa": [
+   "ảnh"
+  ],
+  "may_ve": 1
  }
 }
