@@ -3703,5 +3703,13 @@
    "công trường"
   ],
   "may_ve": 1
+ },
+ "ve_den_long_cay_gay": {
+  "ten": "đèn lồng và cây gậy",
+  "tu_khoa": [
+   "đèn lồng",
+   "gậy"
+  ],
+  "may_ve": 1
  }
 }
