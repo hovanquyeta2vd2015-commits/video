@@ -3630,5 +3630,12 @@
    "phòng họp"
   ],
   "may_ve": 1
+ },
+ "ve_dai_binh_3uxx": {
+  "ten": "đai binh",
+  "tu_khoa": [
+   "đai binh"
+  ],
+  "may_ve": 1
  }
 }
