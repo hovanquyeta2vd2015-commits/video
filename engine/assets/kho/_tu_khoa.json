@@ -3608,5 +3608,13 @@
    "đèn lồng"
   ],
   "may_ve": 1
+ },
+ "ve_cay_but_may_tinh": {
+  "ten": "cây bút và máy tính",
+  "tu_khoa": [
+   "bút",
+   "máy tính"
+  ],
+  "may_ve": 1
  }
 }
