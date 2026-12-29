@@ -3651,5 +3651,12 @@
    "tượng"
   ],
   "may_ve": 1
+ },
+ "ve_canh_phong_ngu": {
+  "ten": "Phòng ngủ",
+  "tu_khoa": [
+   "phòng ngủ"
+  ],
+  "may_ve": 1
  }
 }
