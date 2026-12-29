@@ -3719,5 +3719,12 @@
    "bút"
   ],
   "may_ve": 1
+ },
+ "ve_canh_khu_pho": {
+  "ten": "Khu phố",
+  "tu_khoa": [
+   "khu phố"
+  ],
+  "may_ve": 1
  }
 }
