@@ -3696,5 +3696,12 @@
    "bánh sinh nhật"
   ],
   "may_ve": 1
+ },
+ "ve_canh_cong_truong": {
+  "ten": "Công trường",
+  "tu_khoa": [
+   "công trường"
+  ],
+  "may_ve": 1
  }
 }
