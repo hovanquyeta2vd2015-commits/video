@@ -3688,5 +3688,13 @@
    "bằng khen"
   ],
   "may_ve": 1
+ },
+ "ve_bo_hoa_banh_sinh_nhat": {
+  "ten": "bó hoa và bánh sinh nhật",
+  "tu_khoa": [
+   "bó hoa",
+   "bánh sinh nhật"
+  ],
+  "may_ve": 1
  }
 }
